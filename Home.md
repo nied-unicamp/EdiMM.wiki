@@ -6,7 +6,6 @@ O Editor Multimodal é um editor que aceita diversas modalidades de interação,
 
 1. [Por que Usar?](https://github.com/INNoWay/EditorMm/wiki/Por-que-usar%3F "Por que Usar?")
 2. [Guia do desenvolvedor](https://github.com/xpaulo/testeEdMm.github.io/wiki/Guia-do-desenvolvedor "Guia do desenvolvedor")
-3. [Issues](https://github.com/INNoWay/EditorMm/issues "Issues")
-4. [Equipe](https://github.com/orgs/nied-unicamp/people "Equipe")
+3. [Equipe](https://github.com/orgs/nied-unicamp/people "Equipe")
 
 
