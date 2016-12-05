@@ -81,7 +81,7 @@ Linguagem fundamental para desenvolvimento de funcionalidades e dinamicidade do 
 
 ## 4. Recomendações Gerais
 
->O SageMathClound, plataforma web muito boa, funciona como se fosse uma "IDE" in clound - cloud.sagemath.com - com suporte para varias linguagem e o melhor, tem com criar um projeto e adicionar colaboradores, onde existe a possibilidade de desenvolvimento de código em conjunto (com chat, vídeo transmissão, etc).
+1 - O SageMathClound, plataforma web muito boa, funciona como se fosse uma "IDE" in clound - cloud.sagemath.com - com suporte para varias linguagem e o melhor, tem com criar um projeto e adicionar colaboradores, onde existe a possibilidade de desenvolvimento de código em conjunto (com chat, vídeo transmissão, etc).
 
->Site para testar código JavaScript, CSS, HTML online - https://jsfiddle.net/.
+2 - Site para testar código JavaScript, CSS, HTML online - https://jsfiddle.net/.
 
