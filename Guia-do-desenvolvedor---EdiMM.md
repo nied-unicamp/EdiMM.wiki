@@ -47,7 +47,7 @@ Linguagem fundamental para desenvolvimento de funcionalidades e dinamicidade do 
 
 1 - Para primeira leitura: (Disponível em: https://developer.mozilla.org/pt-BR/docs/Aprender/Getting_started_with_the_web/JavaScript_basico, acesso em: 01/11/2016).
 
-2 - Livro: JavaScript: Guia de Consulta Rápida, DAMIANI, E. B. - Livro muito bom para introdução, mas com uma linguagem um tanto rebuscada. (Disponível no IMECC).
+2 - Livro: JavaScript: Guia de Consulta Rápida, DAMIANI, E. B. - Livro muito bom para introdução, mas com uma linguagem um tanto rebuscada. (Disponível no [IMECC](https://www.ime.unicamp.br/)).
 
 - Exercícios:     JAVASCRIPT (en-US): (Disponível em: http://www.w3resource.com/javascript-exercises/, acesso em: 01/11/2016).
 
@@ -60,7 +60,7 @@ Linguagem fundamental para desenvolvimento de funcionalidades e dinamicidade do 
 
 #### **2.5 PHP**
 
-1 - Livro: Desenvolvendo Websites com PHP, NIEDERAUER, J. 2.ed. - Linguagem bem didática, com o porém, não tem exercícios ao final dos capítulos -  (Disponível no IMECC).
+1 - Livro: Desenvolvendo Websites com PHP, NIEDERAUER, J. 2.ed. - Linguagem bem didática, com o porém, não tem exercícios ao final dos capítulos -  (Disponível no [IMECC](https://www.ime.unicamp.br/)).
 
 - Exercícios PHP (en-US): (Disponível em: http://www.w3resource.com/php-exercises/, acesso em: 06/06/2016).
 
@@ -74,8 +74,9 @@ Linguagem fundamental para desenvolvimento de funcionalidades e dinamicidade do 
 
 ## 3. Ferramentas para Desenvolvimento
 
-1 - Xampp (Servidor Apache; SGBD MySQL): Link para download: https://www.apachefriends.org/pt_br/download.html. Em caso de dúvidas a respeito do xampp, consulte o link: https://www.youtube.com/watch?v=Eo34X39KouU.
+1 - Xampp (Servidor Apache; SGBD, MySQL, PHP **v-???**): Link para download: https://www.apachefriends.org/pt_br/download.html. Em caso de dúvidas a respeito do xampp, consulte o link: https://www.youtube.com/watch?v=Eo34X39KouU.
 
+3 - Servidor PHP
 2 - Github (Repositório): Link para download: https://desktop.github.com/. Em caso de dúvida na utilização da ferramenta github, consulte o link: http://mobgeek.com.br/blog/tutorial-git-iniciantes.
 
 ## 4. Recomendações Gerais
