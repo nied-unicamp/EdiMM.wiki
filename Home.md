@@ -6,6 +6,6 @@ O EdiMM é um Editor Multimodal, isto é, um editor que aceita diversas modalida
 
 1. [Por que Usar?](https://github.com/INNoWay/EditorMm/wiki/Por-que-usar%3F "Por que Usar?")
 2. [Guia do desenvolvedor](https://github.com/INNoWay/EditorMm/wiki/Guia-do-desenvolvedor---EdiMM "Guia do desenvolvedor")
-3. [Equipe](https://github.com/INNoWay/EditorMm/wiki/"Equipe")
+3. [Equipe](https://github.com/INNoWay/EditorMm/wiki/Equipe)
 
 
