@@ -1,1 +1,1 @@
-EdMm Rights
+.
