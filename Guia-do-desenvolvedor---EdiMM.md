@@ -94,8 +94,6 @@ Links úteis**:
 1 - JavaScript:
 > http://snapsvg.io/ - Biblioteca SVG
 
-> http://www.fabacademy.org/archives/2014/tutorials/providence/usingSnapSVG/
-
 > http://cancerbero.mbarreneche.com/raphaeltut/ - Tutorial Biblioteca Raphael JS
 
 > http://stackoverflow.com/questions/588718/jquery-svg-vs-raphael - Comparação de bibliotecas para trabalhar elementos SVG
