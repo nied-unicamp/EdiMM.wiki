@@ -104,5 +104,7 @@ Links úteis**:
 
 > http://leocs.me/jquery-drawsvg/ - jQuery plugin to animate SVG paths
 
+> https://www.npmjs.com/ - Site com diversidade de pacotes JavaScript
+
 2 - SVG:
 > http://svglab.com/exp/ - Experimentos com SVG
