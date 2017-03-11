@@ -4,6 +4,7 @@ Data  |  Versão  | Descrição  | Autores
 ------|----------|------------|---------
 01 à 10/06/2016 | 1.0 | Primeira versão do documento | [Josenilton Santos](https://github.com/n3wt0nSAN) / [Flávia Linhais Arantes](https://github.com/flavialin)
 01/11/2016 | 1.1 | Atualização: novas referêrencias | [Josenilton Santos](https://github.com/n3wt0nSAN)
+11/03/2017 | 1.2 | Atualização: Links úteis adicionados | [Josenilton Santos](https://github.com/n3wt0nSAN)
 
 ## 1. Objetivo do documento
 
@@ -85,3 +86,23 @@ Linguagem fundamental para desenvolvimento de funcionalidades e dinamicidade do 
 
 2 - Site para testar código JavaScript, CSS, HTML online - https://jsfiddle.net/.
 
+
+## 5. Links Úteis
+
+Links úteis**:
+
+1 - JavaScript:
+> http://snapsvg.io/ - Biblioteca SVG
+
+> http://www.fabacademy.org/archives/2014/tutorials/providence/usingSnapSVG/
+
+> http://cancerbero.mbarreneche.com/raphaeltut/ - Tutorial Biblioteca Raphael JS
+
+> http://stackoverflow.com/questions/588718/jquery-svg-vs-raphael - Comparação de bibliotecas para trabalhar elementos SVG
+
+> http://marmelab.com/Raphael.InlineTextEditing/ - Texto multilinhas com Raphael JS
+
+> http://leocs.me/jquery-drawsvg/ - jQuery plugin to animate SVG paths
+
+2 - SVG:
+> http://svglab.com/exp/ - Experimentos com SVG
