@@ -1,4 +1,4 @@
-Bem-vindo à wiki do Editor Multimodal!
+Bem-vindo à wiki do EdiMM!
 
 # O que é o EdiMM
 
