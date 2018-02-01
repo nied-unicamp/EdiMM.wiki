@@ -17,7 +17,7 @@
 * ### **Para trocar a senha dê o comando e utilize a senha temporária e altere a senha:**
    /usr/bin/mysql_secure_installation
 
-* **Colocar a pasta do EdiMM na pasta /var/www/html/ e acessar no browzer como localhost/EdiMM**
+* ### **Colocar a pasta do EdiMM na pasta /var/www/html/ e acessar no browzer como localhost/EdiMM**
 
 ## **No Windows:**
 * Instalar o software XAMPP para administrar o apache e o php 
