@@ -1,4 +1,4 @@
-## **No fedora 27: **
+## **No fedora 27:**
 
 * ### **Para instalar o apache e o php basta executar o comando:**
 sudo dnf group install "Web Server"
